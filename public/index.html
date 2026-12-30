@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Secure OTP Verification</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="card">
+      <div class="brand"><span class="brand-icon">✓</span><span>SECURE VERIFY</span></div>
+      <div class="lock">🔐</div>
+      <h1>Mobile Verification</h1>
+      <p class="subtitle">Apna mobile number verify karne ke liye 6-digit OTP paayein.</p>
+
+      <form id="sendForm">
+        <label for="mobile">Mobile number</label>
+        <div class="phone-field"><span>🇮🇳 +91</span><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" placeholder="10-digit mobile number" required></div>
+        <button id="sendButton" type="submit">Send OTP <span>→</span></button>
+      </form>
+
+      <form id="verifyForm" class="hidden">
+        <label for="otp">6-digit OTP</label>
+        <input id="otp" class="otp-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="• • • • • •" required>
+        <p class="hint">OTP 2 minutes tak valid rahega.</p>
+        <button id="verifyButton" type="submit">Verify OTP <span>→</span></button>
+        <button id="changeNumber" class="text-button" type="button">Change mobile number</button>
+      </form>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div class="footer">Your verification is protected by secure server-side checks.</div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
